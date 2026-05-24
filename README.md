@@ -1,6 +1,8 @@
 # DECODE_INTERFACE
 
-ETHN 3R final project. A terminal interface for decoding cultural messages.
+ETHN 3R at UC San Diego final project. A terminal interface for "decoding" cultural messages.
+
+[See the site here](https://benmiller0.github.io/ethn3r_creative_perspective/)
 
 ## Features
 
@@ -19,14 +21,3 @@ ETHN 3R final project. A terminal interface for decoding cultural messages.
 - `artifact4.html` - Artifact 04 analysis
 - `css/styles.css` - Terminal styling
 - `js/main.js` - Interactive scripts
-
-## Usage
-
-1. Open `index.html`
-2. Click artifact to view analysis
-3. Switch between code tabs
-4. Add content to `[INSERT TEXT]` placeholders
-
----
-
-// DECODING_ACTIVE
