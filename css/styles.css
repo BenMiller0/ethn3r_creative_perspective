@@ -132,6 +132,31 @@ main {
     font-size: 0.8rem;
 }
 
+.artifact-header-images {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.artifact-header-images img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 1px solid #00ff00;
+}
+
+.artifact-icon-images img {
+    object-fit: contain;
+}
+
+.artifact-single-image {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .code-tabs {
     display: flex;
     flex-wrap: wrap; /* Allows tabs to stack on small phones */
@@ -188,4 +213,5 @@ footer {
     main { padding: 1rem; }
     .artifact-preview { padding: 1rem; }
     .artifact-display h2 { font-size: 1.2rem; }
+    .artifact-header-images { grid-template-columns: 1fr; }
 }
