@@ -157,6 +157,24 @@ main {
     margin-right: auto;
 }
 
+.artifact-single-image img {
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
+.about-section {
+    margin-top: 3rem;
+    padding: 1.5rem;
+    border: 1px solid #00ff00;
+    background: rgba(0, 255, 0, 0.02);
+    text-align: left;
+}
+
+.about-section p {
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
 .artifact-video {
     width: min(100%, 720px);
     aspect-ratio: 16 / 9;
